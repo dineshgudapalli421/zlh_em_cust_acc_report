@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Mon Jul 06 2026 22:48:48 GMT+0530 (India Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://sapsdvapp.aws.londonhydro.cloud:8000/sap/opu/odata/sap/ZUI_EM_CUST_ACC_REPORTING",
+    "appName": "zlh_em_cust_acc_report",
+    "appTitle": "Electricity Audit Report",
+    "appDescription": "Electricity Audit Report",
+    "appNamespace": "com.sap.lh.mp",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.0",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.18.6",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZC_EM_CUST_ACC_REPORTING"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
