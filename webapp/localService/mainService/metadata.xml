@@ -42,21 +42,19 @@
             <EntityType Name="ZC_EM_CUST_ACC_REPORTINGType" sap:label="Account Reporting" sap:content-version="1">
                 <Key>
                     <PropertyRef Name="Installation"/>
-                    <PropertyRef Name="BusinessPartner"/>
-                    <PropertyRef Name="ContractAccount"/>
-                    <PropertyRef Name="Contract"/>
+                    <PropertyRef Name="Operand"/>
                 </Key>
                 <Property Name="Installation" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Installation"/>
-                <Property Name="BusinessPartner" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Business Partner" sap:quickinfo="Business Partner Number"/>
-                <Property Name="ContractAccount" Type="Edm.String" Nullable="false" MaxLength="12" sap:display-format="UpperCase" sap:label="Contract Account" sap:quickinfo="Contract Account Number"/>
-                <Property Name="Contract" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Contract"/>
-                <Property Name="Operand" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Operand"/>
-                <Property Name="Billingclass" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Billing Class"/>
-                <Property Name="CustomerName" Type="Edm.String" MaxLength="163"/>
-                <Property Name="ServiceAddress" Type="Edm.String" MaxLength="123"/>
-                <Property Name="RateCategory" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Rate category"/>
+                <Property Name="Operand" Type="Edm.String" Nullable="false" MaxLength="10" sap:display-format="UpperCase" sap:label="Operand"/>
+                <Property Name="BusinessPartner" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Business Partner" sap:quickinfo="Business Partner Number"/>
+                <Property Name="ContractAccount" Type="Edm.String" MaxLength="12" sap:display-format="UpperCase" sap:label="Contract Account" sap:quickinfo="Contract Account Number"/>
+                <Property Name="Contract" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Contract"/>
+                <Property Name="customername" Type="Edm.String" MaxLength="81"/>
                 <Property Name="MeterNumber" Type="Edm.String" MaxLength="18" sap:display-format="UpperCase" sap:label="Equipment" sap:quickinfo="Equipment Number"/>
-                <Property Name="Active" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Key 3" sap:quickinfo="Third key field for operand value"/>
+                <Property Name="ServiceAddress" Type="Edm.String" MaxLength="123"/>
+                <Property Name="ratecategory" Type="Edm.String" MaxLength="10" sap:display-format="UpperCase" sap:label="Rate Category"/>
+                <Property Name="active" Type="Edm.String" MaxLength="1" sap:display-format="UpperCase" sap:label="Key 3" sap:quickinfo="Third key field for operand value"/>
+                <Property Name="Billingclass" Type="Edm.String" MaxLength="4" sap:display-format="UpperCase" sap:label="Billing Class"/>
             </EntityType>
             <EntityType Name="SAP__Currency" sap:content-version="1">
                 <Key>

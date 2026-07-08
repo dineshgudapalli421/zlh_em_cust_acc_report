@@ -51,19 +51,25 @@
                             <PropertyValue Property="Value" Path="Contract"/>
                         </Record>
                         <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="CustomerName"/>
+                            <PropertyValue Property="Value" Path="customername"/>
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="ServiceAddress"/>
                         </Record>
                         <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="RateCategory"/>
+                            <PropertyValue Property="Value" Path="ratecategory"/>
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Value" Path="MeterNumber"/>
                         </Record>
                         <Record Type="UI.DataField">
-                            <PropertyValue Property="Value" Path="Active"/>
+                            <PropertyValue Property="Value" Path="active"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Operand"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Value" Path="Billingclass"/>
                         </Record>
                     </Collection>
                 </Annotation>
@@ -87,7 +93,7 @@
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="Customer Name"/>
-                            <PropertyValue Property="Value" Path="CustomerName"/>
+                            <PropertyValue Property="Value" Path="customername"/>
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="Service Address"/>
@@ -95,7 +101,7 @@
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="Rate Category"/>
-                            <PropertyValue Property="Value" Path="RateCategory"/>
+                            <PropertyValue Property="Value" Path="ratecategory"/>
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="Meter Number"/>
@@ -103,7 +109,15 @@
                         </Record>
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="Active Status"/>
-                            <PropertyValue Property="Value" Path="Active"/>
+                            <PropertyValue Property="Value" Path="active"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Operand"/>
+                            <PropertyValue Property="Value" Path="Operand"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Billing Class"/>
+                            <PropertyValue Property="Value" Path="Billingclass"/>
                         </Record>
                     </Collection>
                 </Annotation>
@@ -111,7 +125,7 @@
                     <Collection>
                         <PropertyPath>Installation</PropertyPath>
                         <PropertyPath>Operand</PropertyPath>
-                        <PropertyPath>RateCategory</PropertyPath>
+                        <PropertyPath>ratecategory</PropertyPath>
                         <PropertyPath>Billingclass</PropertyPath>
                     </Collection>
                 </Annotation>
